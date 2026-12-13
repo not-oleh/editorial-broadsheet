@@ -75,10 +75,13 @@ Use native `<dialog>` for *"continued on page 04 →"* stories so front-page bri
 </dialog>
 ```
 
-## Animation & Motion Discipline
+## Real-Life Paper-Curl Physics & Motion Discipline
 
-- **3D Sheet Turn**: Outgoing sheet folds around its spine (`transform-origin: left center` for next, `right center` for prev) with a subtle `rotateY(±18deg)` and paper-crease shadow sweep (`::after`), while the incoming sheet glides into place over `540ms` (`cubic-bezier(0.22, 1, 0.36, 1)`).
+- **Physical Finger Page Turn**: Turning a sheet uses real Euclidean fold-line geometry (`clip-path` half-plane slicing + exact geometric reflection across the moving diagonal fold) — never a fade-in/fade-out crossfade.
+  - The destination sheet sits crisp and flat underneath (`opacity: 1`) and is progressively uncovered as the top sheet curls away.
+  - The lifted flap renders the **reverse newsprint back-of-paper** with faint mirrored ghost ink bleed-through (`opacity: 0.11`), a cylindrical curved paper highlight & crease sheen (`.eb-curl-sheen`), a 3D drop shadow cast onto the unturned page, and a moving cast shadow sweeping across the revealed page underneath.
+- **Interactive Corner Dog-Ear & Live Finger Drag**: In Edition mode, hovering the bottom-right (or bottom-left) corner gently lifts the corner of the paper to preview the next/previous sheet; grabbing and dragging with mouse or touch lets the reader literally pull the paper corner in real time (clamped to the physical left spine arc) and either flick/release past 24% to complete the turn or let it spring smoothly back.
 - **No trapped scrollbars**: Active sheets stay in normal document flow (`display: block`), so tall spreads scroll naturally with the browser viewport.
-- **Reduced motion**: Under `prefers-reduced-motion: reduce`, `edition.js` swaps sheets immediately without 3D transforms, and CSS suppresses drawer slide animations.
-- **Keyboard & touch**: `ArrowLeft` / `ArrowRight` turn sheets in Edition mode (automatically ignored when focus is inside inputs or open `<dialog>`s), plus horizontal touch swipe (`> 64px` with horizontal intent ratio `1.5×`).
-- **Native print (`@media print`)**: Automatically reveals all sheets even when in Edition mode, strips interactive folio/nav chrome, and inserts clean `break-after: page` between broadsheets.
+- **Reduced motion**: Under `prefers-reduced-motion: reduce`, `edition.js` hides the corner peel zones and swaps sheets immediately without animation, and CSS suppresses drawer slide animations.
+- **Keyboard & touch**: `ArrowLeft` / `ArrowRight` trigger the full 860ms arched paper-turn sweep in Edition mode (automatically ignored when focus is inside inputs or open `<dialog>`s), alongside corner dragging and horizontal touch swipe.
+- **Native print (`@media print`)**: Automatically reveals all sheets even when in Edition mode, hides interactive folio/nav/corner chrome, and inserts clean `break-after: page` between broadsheets.

@@ -70,7 +70,7 @@ Editorial Broadsheet separates **visual aesthetic** from **reading mechanics**, 
 | Format | Best for | Included interactions |
 | :--- | :--- | :--- |
 | **Continuous Broadsheet** *(default)* | Portfolios, product launches, essays, changelogs, SaaS hubs, docs | Stacked `.eb-sheet` spreads, sticky running folio (`.eb-folio`) tracking active section via `IntersectionObserver`, and slide-over `<dialog>` continuation drawers (*"continued on page 04 →"*). |
-| **Multi-Sheet Edition** *(opt-in / toggleable)* | Digital magazines, annual reports, pitch issues, case-study monographs | GPU-composited 3D paper-fold sheet turns with crease shadow, `←` / `→` keyboard & touch swipe turning, floating sheet tabs, URL hash sync, and `prefers-reduced-motion` instant fallback. |
+| **Multi-Sheet Edition** *(opt-in / toggleable)* | Digital magazines, annual reports, pitch issues, case-study monographs | Real-life **finger-driven paper-curl physics** (diagonal fold reflection revealing the reverse newsprint back with faint ink bleed-through, cylindrical sheen, dual cast shadows, hover corner dog-ear peel, live mouse/touch corner dragging, `←` / `→` keyboard turns, URL hash sync, and `prefers-reduced-motion` instant fallback). |
 
 Both formats share a native **`@media print`** stylesheet—pressing `⌘P` / `Ctrl+P` expands every sheet with clean page breaks and hides interactive chrome.
 
