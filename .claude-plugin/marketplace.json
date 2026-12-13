@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "editorial-broadsheet",
+  "description": "A Claude Code skill for building editorial broadsheet websites, digital publications, and interactive multi-sheet magazines.",
+  "owner": {
+    "name": "Oleh Hnatkovskyi",
+    "url": "https://github.com/not-oleh"
+  },
+  "plugins": [
+    {
+      "name": "editorial-broadsheet",
+      "description": "Build print-grade editorial broadsheet websites, data journalism spreads, and animated multi-sheet editions.",
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}

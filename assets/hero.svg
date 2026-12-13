@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="EDITORIAL BROADSHEET — A Claude Code skill for print-grade newspaper websites, data journalism spreads, and animated multi-sheet editions.">
+  <rect width="1200" height="420" fill="#DCD9D0"/>
+  <!-- Framed Broadsheet Page -->
+  <rect x="28" y="22" width="1144" height="376" fill="#F5F3EE" stroke="#C6C3BA" stroke-width="1"/>
+  <!-- Micro Folio -->
+  <text x="58" y="52" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" font-weight="600" fill="#141413" letter-spacing="1.4">01  |  ISSUE #15  |  CLAUDE CODE &amp; AGENT SKILL</text>
+  <text x="1142" y="52" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11" fill="#5F5D58" letter-spacing="1.2">SCROLL  ·  EDITION  ·  PRINT</text>
+  <line x1="58" y1="64" x2="1142" y2="64" stroke="#C6C3BA" stroke-width="1"/>
+
+  <!-- Left Ear Box -->
+  <rect x="58" y="80" width="186" height="114" fill="#141413"/>
+  <rect x="58" y="190" width="186" height="4" fill="#BE3B32"/>
+  <text x="74" y="106" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" fill="#FAF9F6" letter-spacing="0.8">PRINT-GRADE</text>
+  <text x="74" y="124" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="800" fill="#FAF9F6" letter-spacing="0.8">WEB SYSTEM</text>
+  <text x="74" y="154" font-family="Inter, system-ui, sans-serif" font-size="24" font-weight="800" fill="#FAF9F6">v1.0</text>
+  <line x1="74" y1="166" x2="228" y2="166" stroke="#FAF9F6" stroke-opacity="0.25" stroke-width="1"/>
+  <text x="74" y="180" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="9" fill="#FAF9F6" fill-opacity="0.8" letter-spacing="1">ZERO DEPENDENCIES</text>
+
+  <!-- Center Nameplate -->
+  <text x="600" y="156" text-anchor="middle" font-family="'Playfair Display', Georgia, 'Times New Roman', serif" font-size="76" font-weight="900" fill="#141413" letter-spacing="-2">Broadsheet</text>
+  <text x="600" y="184" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="15" fill="#5F5D58">Contemporary editorial design system &amp; interactive multi-sheet skill</text>
+
+  <!-- Right Metadata + Barcode -->
+  <line x1="946" y1="80" x2="946" y2="194" stroke="#C6C3BA" stroke-width="1"/>
+  <text x="962" y="102" font-family="Inter, system-ui, sans-serif" font-size="15" font-weight="700" fill="#141413">MIT FREE</text>
+  <text x="962" y="122" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#3A3936">12-COL HAIRLINE</text>
+  <text x="962" y="139" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#3A3936">MODES A / B / C</text>
+  <text x="962" y="156" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#3A3936">6 DIRECTIONS</text>
+  <text x="962" y="173" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#BE3B32">SVG DATA CHARTS</text>
+  <text x="962" y="190" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#5F5D58">ISSN 2026-EB01</text>
+  <!-- Barcode bars -->
+  <g fill="#141413" opacity="0.88">
+    <rect x="1110" y="84" width="32" height="3"/><rect x="1110" y="90" width="32" height="1.5"/>
+    <rect x="1110" y="95" width="32" height="4"/><rect x="1110" y="103" width="32" height="2"/>
+    <rect x="1110" y="108" width="32" height="5"/><rect x="1110" y="116" width="32" height="1.5"/>
+    <rect x="1110" y="121" width="32" height="3.5"/><rect x="1110" y="128" width="32" height="2"/>
+    <rect x="1110" y="133" width="32" height="4.5"/><rect x="1110" y="141" width="32" height="1.5"/>
+    <rect x="1110" y="146" width="32" height="3"/><rect x="1110" y="153" width="32" height="5"/>
+    <rect x="1110" y="162" width="32" height="2"/><rect x="1110" y="167" width="32" height="4"/>
+    <rect x="1110" y="175" width="32" height="1.5"/><rect x="1110" y="180" width="32" height="4"/>
+    <rect x="1110" y="187" width="32" height="2"/>
+  </g>
+
+  <!-- Masthead Rule -->
+  <line x1="58" y1="210" x2="1142" y2="210" stroke="#141413" stroke-width="1.5"/>
+
+  <!-- Vermilion Section Bar -->
+  <rect x="58" y="226" width="1084" height="22" fill="#BE3B32"/>
+  <text x="70" y="241" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#FAF9F6" letter-spacing="1.4">EDITORIAL BROADSHEET · DESIGN SYSTEM</text>
+  <text x="1130" y="241" text-anchor="end" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" fill="#FAF9F6">continued in README →</text>
+
+  <!-- 3-Column Feature Teasers -->
+  <g transform="translate(58, 266)">
+    <text x="0" y="14" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#BE3B32" letter-spacing="1.2">01 · PRINT GRID &amp; TYPE</text>
+    <text x="0" y="39" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#141413">Hairline 12-Col Architecture</text>
+    <text x="0" y="62" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">Multi-column serif prose, optical drop caps,</text>
+    <text x="0" y="80" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">red-flanked banners &amp; inverted vermilion bands.</text>
+
+    <line x1="364" y1="0" x2="364" y2="96" stroke="#C6C3BA" stroke-width="1"/>
+    <text x="386" y="14" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#BE3B32" letter-spacing="1.2">02 · DUAL READING FORMATS</text>
+    <text x="386" y="39" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#141413">Scroll ↔ Animated Sheet Turn</text>
+    <text x="386" y="62" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">Scrollable broadsheet with live sticky folio,</text>
+    <text x="386" y="80" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">or 3D paper-fold Edition mode with ← / → nav.</text>
+
+    <line x1="734" y1="0" x2="734" y2="96" stroke="#C6C3BA" stroke-width="1"/>
+    <text x="756" y="14" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="700" fill="#BE3B32" letter-spacing="1.2">03 · DATA JOURNALISM</text>
+    <text x="756" y="39" font-family="Georgia, serif" font-size="21" font-weight="700" fill="#141413">Zero-Dependency Editorial SVG</text>
+    <text x="756" y="62" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">Stacked proportion bars, annotated pie charts,</text>
+    <text x="756" y="80" font-family="Georgia, serif" font-size="13.5" fill="#3A3936">01–09 index grids, ledgers &amp; print CSS.</text>
+  </g>
+</svg>

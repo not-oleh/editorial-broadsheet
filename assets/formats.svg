@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" role="img" aria-label="Two built-in reading formats: Continuous Broadsheet scroll mode and Multi-Sheet Edition animated page-turn mode">
+  <rect width="1200" height="280" fill="#F5F3EE" stroke="#C6C3BA" stroke-width="1"/>
+  <!-- Left Panel: Continuous Broadsheet -->
+  <g transform="translate(28, 24)">
+    <rect width="556" height="232" fill="#FAF9F6" stroke="#141413" stroke-width="1"/>
+    <rect width="556" height="24" fill="#141413"/>
+    <text x="14" y="16" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FAF9F6" letter-spacing="1.2">FORMAT 01 · CONTINUOUS BROADSHEET (DEFAULT)</text>
+    <!-- Mini vertical scroll preview -->
+    <g transform="translate(20, 40)">
+      <rect width="150" height="172" fill="#DCD9D0" stroke="#C6C3BA" stroke-width="1"/>
+      <rect x="8" y="8" width="134" height="14" fill="#FAF9F6" stroke="#141413" stroke-width="0.8"/>
+      <rect x="12" y="13" width="44" height="4" fill="#141413"/>
+      <rect x="110" y="12" width="28" height="6" fill="#BE3B32"/>
+      <!-- Sheet 1 -->
+      <rect x="12" y="28" width="126" height="62" fill="#F5F3EE" stroke="#C6C3BA" stroke-width="0.8"/>
+      <rect x="18" y="34" width="114" height="6" fill="#BE3B32"/>
+      <rect x="18" y="45" width="72" height="36" fill="#E4E2DC"/>
+      <rect x="96" y="45" width="36" height="36" fill="#E4E2DC"/>
+      <!-- Sheet 2 -->
+      <rect x="12" y="98" width="126" height="64" fill="#F5F3EE" stroke="#C6C3BA" stroke-width="0.8"/>
+      <rect x="18" y="104" width="26" height="14" fill="#BE3B32"/>
+      <rect x="106" y="104" width="26" height="14" fill="#BE3B32"/>
+      <rect x="44" y="104" width="62" height="14" fill="#FAF9F6" stroke="#141413" stroke-width="0.7"/>
+      <rect x="18" y="124" width="114" height="30" fill="#B8382F"/>
+    </g>
+    <g transform="translate(190, 48)">
+      <text x="0" y="18" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#141413">Scrollable Broadsheet</text>
+      <text x="0" y="46" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#3A3936">Best for portfolios, launches, essays,</text>
+      <text x="0" y="65" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#3A3936">SaaS marketing &amp; documentation hubs.</text>
+      <line x1="0" y1="84" x2="340" y2="84" stroke="#C6C3BA" stroke-width="1"/>
+      <text x="0" y="106" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• Sticky folio tracks active sheet live</text>
+      <text x="0" y="128" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• Slide-over continuation drawers</text>
+      <text x="0" y="150" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• Native web links, SEO &amp; print CSS</text>
+    </g>
+  </g>
+
+  <!-- Right Panel: Multi-Sheet Edition -->
+  <g transform="translate(616, 24)">
+    <rect width="556" height="232" fill="#FAF9F6" stroke="#141413" stroke-width="1"/>
+    <rect width="556" height="24" fill="#BE3B32"/>
+    <text x="14" y="16" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="10.5" font-weight="600" fill="#FAF9F6" letter-spacing="1.2">FORMAT 02 · MULTI-SHEET EDITION (PAGINATED)</text>
+    <!-- Mini 3D turn preview -->
+    <g transform="translate(20, 40)">
+      <rect width="150" height="172" fill="#DCD9D0" stroke="#C6C3BA" stroke-width="1"/>
+      <!-- Underlying sheet -->
+      <rect x="20" y="18" width="116" height="122" fill="#FAF9F6" stroke="#C6C3BA" stroke-width="0.8"/>
+      <rect x="28" y="28" width="100" height="12" fill="#BE3B32"/>
+      <rect x="28" y="48" width="46" height="40" fill="#E4E2DC"/>
+      <rect x="80" y="48" width="48" height="40" fill="#E4E2DC"/>
+      <!-- Turning sheet overlay -->
+      <polygon points="16,18 92,10 92,146 16,140" fill="#F5F3EE" stroke="#141413" stroke-width="1"/>
+      <polygon points="82,11 92,10 92,146 82,145" fill="#141413" fill-opacity="0.14"/>
+      <rect x="24" y="28" width="54" height="6" fill="#141413"/>
+      <rect x="24" y="42" width="54" height="44" fill="#B8382F"/>
+      <!-- Bottom edition bar -->
+      <rect x="14" y="148" width="122" height="16" fill="#FAF9F6" stroke="#141413" stroke-width="0.8"/>
+      <rect x="48" y="151" width="24" height="10" fill="#BE3B32"/>
+      <rect x="76" y="151" width="24" height="10" fill="#E4E2DC"/>
+    </g>
+    <g transform="translate(190, 48)">
+      <text x="0" y="18" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#141413">Animated Multi-Sheet</text>
+      <text x="0" y="46" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#3A3936">Best for digital magazines, annual</text>
+      <text x="0" y="65" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#3A3936">reports, pitch issues &amp; lookbooks.</text>
+      <line x1="0" y1="84" x2="340" y2="84" stroke="#C6C3BA" stroke-width="1"/>
+      <text x="0" y="106" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• 3D paper-fold turn + crease shadow</text>
+      <text x="0" y="128" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• Keyboard ←/→, swipe &amp; hash sync</text>
+      <text x="0" y="150" font-family="'IBM Plex Mono', ui-monospace, monospace" font-size="11.5" fill="#141413">• Reduced-motion instant fallback</text>
+    </g>
+  </g>
+</svg>

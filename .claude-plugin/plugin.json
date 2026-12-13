@@ -1,0 +1,21 @@
+{
+  "name": "editorial-broadsheet",
+  "version": "1.0.0",
+  "description": "Build print-grade editorial broadsheet websites, publications, and data journalism UI: 12-column hairline grids, multi-column serif typography, drop caps, inverted vermilion feature bands, zero-dependency SVG charts, and optional animated Multi-Sheet Edition mode.",
+  "author": {
+    "name": "Oleh Hnatkovskyi",
+    "url": "https://github.com/not-oleh"
+  },
+  "license": "MIT",
+  "keywords": [
+    "editorial",
+    "broadsheet",
+    "newspaper",
+    "magazine",
+    "typography",
+    "data-journalism",
+    "design",
+    "ui",
+    "css"
+  ]
+}
